@@ -1,1 +1,1 @@
- * [Start](https://github.com/zwiastunsw/web-design-standards/wiki/readmee.md)
+ * [Start](home)
